@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+coverage/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

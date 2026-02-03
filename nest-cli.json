@@ -1,0 +1,62 @@
+{
+  "projects": {
+    "auth": {
+      "type": "library",
+      "root": "libs/auth",
+      "entryFile": "index",
+      "sourceRoot": "libs/auth/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/auth/tsconfig.lib.json"
+      }
+    },
+    "common": {
+      "type": "library",
+      "root": "libs/common",
+      "entryFile": "index",
+      "sourceRoot": "libs/common/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/common/tsconfig.lib.json"
+      }
+    },
+    "events": {
+      "type": "library",
+      "root": "libs/events",
+      "entryFile": "index",
+      "sourceRoot": "libs/events/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/events/tsconfig.lib.json"
+      }
+    },
+    "libs/auth": {
+      "type": "library",
+      "root": "libs/libs/auth",
+      "entryFile": "index",
+      "sourceRoot": "libs/libs/auth/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/libs/auth/tsconfig.lib.json"
+      }
+    },
+    "libs/common": {
+      "type": "library",
+      "root": "libs/libs/common",
+      "entryFile": "index",
+      "sourceRoot": "libs/libs/common/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/libs/common/tsconfig.lib.json"
+      }
+    },
+    "libs/events": {
+      "type": "library",
+      "root": "libs/libs/events",
+      "entryFile": "index",
+      "sourceRoot": "libs/libs/events/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/libs/events/tsconfig.lib.json"
+      }
+    }
+  },
+  "compilerOptions": {
+    "webpack": true,
+    "libraryPrefix": "@libs"
+  }
+}
